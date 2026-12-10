@@ -1,3 +1,9 @@
+## [1.9.0](https://github.com/HDRUK/search-service/compare/v1.8.1...v1.9.0) (2026-12-10)
+
+### ✨ Features
+
+* **GAT-9233:** scope Elasticsearch dataset queries to the partner context (#197) ([0b68ab6](https://github.com/HDRUK/search-service/commit/0b68ab6a8944255f3d24d8bf8286ae6c81823f3e)), closes [GAT-9233](undefinedGAT-9233)
+
 ## [1.8.1](https://github.com/HDRUK/search-service/compare/v1.8.0...v1.8.1) (2026-07-24)
 
 ### 🐛 Bug Fixes
